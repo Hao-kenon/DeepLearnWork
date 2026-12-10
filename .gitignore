@@ -1,0 +1,70 @@
+# ===== Python 编译产物 / 打包产物 =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+build/
+dist/
+wheels/
+
+# ===== 虚拟环境（.venv 由 uv 创建，体积大且可重建） =====
+.venv/
+venv/
+env/
+ENV/
+
+# ===== 测试 / 类型检查 / 格式化缓存 =====
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== IDE =====
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# ===== 操作系统 =====
+Thumbs.db
+ehthumbs.db
+desktop.ini
+.DS_Store
+
+# ===== 本地环境变量 / 密钥（作业中极少用到，留作保护） =====
+.env
+.env.*
+!.env.example
+
+# ===== 临时文件 / 日志 =====
+*.log
+~$*
+*.tmp
+
+# ===== 实验产物：results/ =====
+# 训练全量历史体积最大、且可由 experiments/run_all.py 重新生成，默认不入库；
+# 其余小体积结果（figures 图、tables 表、summary/cases）建议入库，便于直接查看与报告引用。
+results/logs/all_histories.json
+
+# 若希望完全不入库任何实验产物，取消下面三行注释：
+# results/figures/
+# results/tables/
+# results/logs/
+
+# ===== docs/ 下由 tools/md2html.py 生成的 HTML（源文件是 .md） =====
+# 若 HTML 本身就是作业交付物需要提交，删除下面这一行即可。
+docs/*.html
+
+# ===== 模型权重（若后续保存 .pt/.npz 检查点，避免误提交） =====
+*.pt
+*.pth
+*.ckpt
+checkpoints/
