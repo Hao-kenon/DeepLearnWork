@@ -1,0 +1,4 @@
+numpy>=1.24
+matplotlib>=3.5
+gymnasium>=0.28
+markdown>=3.11.4
