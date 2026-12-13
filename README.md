@@ -38,15 +38,11 @@ pip install -r requirements.txt
 │   └── _diag.py            # 训练趋势诊断脚本
 ├── tests/
 │   └── run_checks.py   # 梯度校验 / 接口检查 / 短训练自检
-├── tools/
-│   └── md2html.py      # 把 Markdown 报告转成带公式的 HTML
 ├── results/
 │   ├── figures/        # 训练曲线、对比图、案例图
 │   ├── tables/         # CSV 表格与 Markdown 表
 │   └── logs/           # JSON 训练记录与汇总
-└── docs/
-    ├── 奖励函数设计文档.md
-    └── 分析报告.md
+
 ```
 
 ## 3. 快速开始
