@@ -1,4 +1,4 @@
-"""统一评估：在固定会话序列上比较任意智能体 / 基线。"""
+"""统一评估：在固定会话序列上比较任意智能体 / 基线。1"""
 import numpy as np
 
 from .dqn import DQNAgent
