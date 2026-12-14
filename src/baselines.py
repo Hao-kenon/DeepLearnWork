@@ -1,5 +1,4 @@
 """非强化学习基线：随机推荐、基于内容推荐、协同过滤、热度推荐。
-
 四种基线均只在"可观测信息"范围内决策（用户画像、产品目录、
 历史交互矩阵），与 DRL 智能体面对相同的推荐动作空间。
 """
@@ -49,6 +48,7 @@ class ContentBasedAgent:
         scores = np.array(scores) + self.rng.normal(0, 0.02, size=len(scores))
         cand = _available(env)
         return int(cand[int(np.argmax(scores[cand]))])
+
 
 
 class CollaborativeFilteringAgent:
