@@ -1,5 +1,5 @@
 """PPO（Proximal Policy Optimization）完整实现：Actor-Critic、GAE、裁剪目标、熵正则。
-
+1
 策略梯度方法：直接参数化策略 π(a|s)，用裁剪的重要性采样比率限制更新幅度（on-policy）。
 """
 import numpy as np
